@@ -29,7 +29,7 @@
 </p>
 
 
-`cici` is an open-source coding agent that lives in your terminal. It reads your
+`cici` is an open-source **c** od **i** ng agent that lives in your terminal. It reads your
 code, edits files, runs shell commands, talks to MCP servers, and orchestrates
 sub-agents — all from a single Python package you can fork and modify.
 
